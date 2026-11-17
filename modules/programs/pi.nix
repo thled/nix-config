@@ -11,14 +11,14 @@
       #json
       ''
         {
-          "defaultModel": "github-copilot/gpt-5.6-luna",
+          "defaultModel": "github-copilot/gpt-6.2-sol",
           "defaultProvider": "github-copilot",
-          "defaultThinkingLevel": "max",
+          "defaultThinkingLevel": "medium",
           "editorPaddingX": 1,
           "outputPad": 0,
           "tuiMode": "fullscreen",
           "enabledModels": [
-            "github-copilot/gpt-5.6-luna",
+            "github-copilot/gpt-6.2-sol",
             "opencode/gpt-6-luna"
           ],
           "enableInstallTelemetry": false,
