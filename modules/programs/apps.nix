@@ -16,6 +16,8 @@
   ];
 
   programs = {
+    localsend.enable = true;
+
     firefox = {
       enable = true;
     };
