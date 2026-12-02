@@ -38,13 +38,14 @@ $env.config = {
     }
   }
   keybindings: [
+    ...$env.config.keybindings
     {
       name: insert_last_token
       modifier: alt
       keycode: char_.
       mode: emacs
       event: [
-        { edit: InsertString, value: " !$" }
+        { edit: InsertString, value: "!$" }
         { send: Enter }
       ]
     }
